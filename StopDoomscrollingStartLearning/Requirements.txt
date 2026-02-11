@@ -1,0 +1,19 @@
+Stop doomscrolling, start learning App requirements document\
+\
+This is an app that will use wikipedia as a resource to satisfy the need to infinitely scroll for new information.\
+\
+The app will have a small scope, and will allow the user to press a button and then view the title and contents of a random wikipedia article.\
+\
+The app will integrate with the existing wikipedia API to get the information required.\
+\
+The app will be styled with a simple black and dark purple colour scheme, following modern design language and usability conventions.\
+\
+The app should launch to a home screen with a title at the top reading \'93Stop Doomscrolling, Start Learning\'94, and one button in the centre saying \'93Show me something\'94\
+\
+Here are some user stories for how the app should behave:\
+\
+As a user, I want to have a button to press, so that I can view the title and contents of a wikipedia article within the app.\
+\
+As a user, I want to have a back button I can press when viewing the contents of a wikipedia article within the app, so that I can go back to the Home Screen.\
+\
+As a user, I want a new wikipedia article to be displayed every time I click the button on the Home Screen, so that I can learn about a wide variety of topics.}
